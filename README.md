@@ -1,2 +1,2 @@
-# Shell
+# shell
 a shell like program 
